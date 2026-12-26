@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Savr",
+      "hasCanvas": false,
+      "bodyTextLen": 3891,
+      "bodyTextHash": "de0515bf3507ad6e6ea872a61a69c70e17ef01585b66621e6c5b7f9b71d6603d",
+      "bodyTextPrefix": "Savr Mississauga L5B 2C9 Flyers Search List Grok Live weekly fly",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Savr",
+      "hasCanvas": false,
+      "bodyTextLen": 3838,
+      "bodyTextHash": "2616ec09d33bd0cd09682e83bb42025cf9f3786284c36c29ec441678e63b8b7a",
+      "bodyTextPrefix": "LIVE FLYERS Savr L5B 2C9 Mississauga L5B 2C9 Live flyers for L5B",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text changed (307 -> 3891 chars, hash mismatch)",
+    "mobile: body text changed (254 -> 3838 chars, hash mismatch)"
+  ]
+}

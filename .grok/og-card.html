@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @font-face {
+      font-family: "Savr Serif";
+      src: url("file:///usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Savr Serif";
+      src: url("file:///usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf") format("truetype");
+      font-weight: 400;
+      font-style: italic;
+    }
+    @font-face {
+      font-family: "Savr Sans";
+      src: url("file:///usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #14160F;
+    }
+    .stage {
+      width: 1200px;
+      height: 630px;
+      position: relative;
+      background:
+        radial-gradient(ellipse at 50% 42%, #22261a 0%, #14160F 68%);
+    }
+    .mark {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      opacity: 0.55;
+    }
+    .mark::before, .mark::after {
+      content: "";
+      position: absolute;
+      background: #8d907f;
+    }
+    .mark::before { left: 6px; top: 0; width: 1px; height: 14px; }
+    .mark::after { left: 0; top: 6px; width: 14px; height: 1px; }
+    .mark.tl { top: 22px; left: 22px; }
+    .mark.tr { top: 22px; right: 22px; }
+    .mark.bl { bottom: 22px; left: 22px; }
+    .mark.br { bottom: 22px; right: 22px; }
+    .paper {
+      position: absolute;
+      left: 96px;
+      top: 58px;
+      width: 1008px;
+      height: 514px;
+      background: #F3EFE4;
+      border-radius: 4px;
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.38);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 42px 64px 28px 72px;
+    }
+    .spine {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 16px;
+      background: #D6F25C;
+    }
+    .lockup {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+    .kicker {
+      margin: 0;
+      font-family: "Savr Sans", sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.42em;
+      color: #14160F;
+      padding-left: 0.42em;
+    }
+    h1 {
+      margin: 16px 0 0;
+      font-family: "Savr Serif", serif;
+      font-weight: 700;
+      font-size: 232px;
+      line-height: 0.92;
+      letter-spacing: -0.04em;
+      color: #14160F;
+    }
+    .tag {
+      margin: 18px 0 0;
+      font-family: "Savr Serif", serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 32px;
+      color: #3d4134;
+    }
+    .produce {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      width: 100%;
+    }
+    .item { width: 132px; height: 100px; position: relative; }
+    .sticker {
+      position: absolute;
+      right: 36px;
+      top: 36px;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: #D6F25C;
+      transform: rotate(9deg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 0 rgba(20, 22, 15, 0.08);
+      z-index: 2;
+    }
+    .sticker span {
+      font-family: "Savr Sans", sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.14em;
+      text-align: center;
+      line-height: 1.15;
+      color: #14160F;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <i class="mark tl"></i><i class="mark tr"></i><i class="mark bl"></i><i class="mark br"></i>
+    <div class="paper">
+      <div class="spine"></div>
+      <div class="sticker"><span>This<br>week</span></div>
+      <div class="lockup">
+        <p class="kicker">TORONTO</p>
+        <h1>Savr</h1>
+        <p class="tag">Weekly flyers</p>
+        <div class="rule"></div>
+      </div>
+      <div class="produce">
+        <div class="item">
+          <svg viewBox="0 0 150 118" width="132" height="100" aria-hidden="true">
+            <ellipse cx="74" cy="72" rx="34" ry="30" fill="#C4452D"/>
+            <ellipse cx="62" cy="62" rx="10" ry="6" fill="#E07A62" opacity="0.55"/>
+            <path d="M74 46c3-14 16-18 24-10-9 2-13 9-14 14" fill="#3E6B3A"/>
+            <path d="M74 46c-4-14-18-16-24-8 8 1 13 7 14 12" fill="#2C5530"/>
+            <path d="M70 44c6-2 12 2 14 8" fill="none" stroke="#1f3d22" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="item">
+          <svg viewBox="0 0 150 118" width="132" height="100" aria-hidden="true">
+            <circle cx="75" cy="66" r="32" fill="#E3943A"/>
+            <circle cx="75" cy="66" r="24" fill="#F6E2B8"/>
+            <path d="M75 42v48M51 66h48M58 50l34 32M92 50L58 82" fill="none" stroke="#E3943A" stroke-width="3"/>
+            <circle cx="75" cy="66" r="5" fill="#E3943A"/>
+            <path d="M75 34c6-8 2-14-2-16 8 2 14 10 10 18" fill="#3E6B3A"/>
+          </svg>
+        </div>
+        <div class="item">
+          <svg viewBox="0 0 150 118" width="132" height="100" aria-hidden="true">
+            <path d="M78 96c-2-22 6-40 22-54-18 6-28 24-28 54z" fill="#3E6B3A"/>
+            <path d="M74 96c2-26-8-46-28-58 16 10 24 30 24 58z" fill="#2F5A32"/>
+            <path d="M76 96c0-24 10-42 8-62-8 16-10 36-8 62z" fill="#6E9A4A"/>
+            <path d="M76 98c18 2 34-6 42-16-16 2-30 8-42 16z" fill="#3E6B3A"/>
+            <path d="M70 40c8-10 20-8 26-2" fill="none" stroke="#2C5530" stroke-width="2"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
