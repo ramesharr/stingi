@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { App, type Tab } from "@/components/app";
+import { InstallGate } from "@/components/install-gate";
 
 const TABS: Tab[] = ["flyers", "items", "list", "grok"];
 
@@ -15,11 +16,13 @@ function Home() {
   const { tab } = Route.useSearch();
   const navigate = Route.useNavigate();
   return (
-    <App
-      tab={tab}
-      onTab={(next) => {
-        void navigate({ search: { tab: next }, replace: true });
-      }}
-    />
+    <InstallGate>
+      <App
+        tab={tab}
+        onTab={(next) => {
+          void navigate({ search: { tab: next }, replace: true });
+        }}
+      />
+    </InstallGate>
   );
 }

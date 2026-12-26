@@ -17,6 +17,8 @@ export const Route = createRootRoute({
           "Weekly flyers from stores across Canada, compared in one place, with a shopper that plans the basket.",
       },
       { name: "theme-color", content: "#12140F" },
+      { name: "apple-mobile-web-app-capable", content: "yes" },
+      { name: "mobile-web-app-capable", content: "yes" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
